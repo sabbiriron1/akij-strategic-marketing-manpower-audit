@@ -2551,7 +2551,7 @@ its source query or document.</p></div><footer>
     if (!el) return false;
     var page = el.closest(".page");
     if (page) show(page.id.replace("pg-",""), true);
-    if (el.tagName === "H3" || el.tagName === "H4") el.scrollIntoView({block:"start"});
+    setTimeout(function(){ el.scrollIntoView({block:"start"}); }, 80);
     return true;
   }
   var INIT_HASH = location.hash;

@@ -2554,14 +2554,13 @@ its source query or document.</p></div><footer>
     if (el.tagName === "H3" || el.tagName === "H4") el.scrollIntoView({block:"start"});
     return true;
   }
-  window.addEventListener("load", function(){
-    var m0 = /^#s(\d+)$/.exec(location.hash);
-    if (m0) { show(m0[1], true); return; }
-    if (!goAnchor(location.hash)) show("1", true);
-  });
-  var m0 = /^#s(\d+)$/.exec(location.hash);
-  show(m0 ? m0[1] : "1", true);
-  if (!m0) goAnchor(location.hash);
+  var INIT_HASH = location.hash;
+  var mInit = /^#s(\d+)$/.exec(INIT_HASH);
+  if (mInit) {
+    show(mInit[1], true);
+  } else if (!goAnchor(INIT_HASH)) {
+    show("1", true);
+  }
   document.querySelectorAll(".rtabs [data-pg]").forEach(function(){});
 })();
 </script></body></html>

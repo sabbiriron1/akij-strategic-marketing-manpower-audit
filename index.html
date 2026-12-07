@@ -4,26 +4,50 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AKIJ Resource — Strategic Marketing Manpower Audit</title>
-<meta name="description" content="Evidence-based audit of the AKIJ Resource marketing workforce: capability, role fit, manpower gaps and individual assessments.">
+<meta name="description" content="Evidence-based audit of the AKIJ Resource marketing workforce: capability, role fit, manpower gaps, individual assessments and the CBDO Target Operating Model.">
 <style>
-:root{--ink:#14181f;--mut:#5c6672;--line:#dcdfe4;--bg:#fff;--soft:#f5f6f8;--acc:#0b4a6f}
+:root{--ink:#14181f;--mut:#5c6672;--line:#dcdfe4;--bg:#fff;--soft:#f5f6f8;--acc:#0b4a6f;--acc2:#127a9e;--warn:#8a5a00;--bad:#9b2226;--ok:#1f6f43}
 *{box-sizing:border-box}
-body{margin:0;background:#eef0f2;color:var(--ink);font:16px/1.6 "Segoe UI",-apple-system,system-ui,sans-serif;
-  min-height:100vh;display:flex;align-items:center;justify-content:center;padding:32px 20px}
-.wrap{width:100%;max-width:900px}
+body{margin:0;background:#eef0f2;color:var(--ink);font:16px/1.6 "Segoe UI",-apple-system,system-ui,sans-serif;padding:32px 20px}
+.wrap{width:100%;max-width:1000px;margin:0 auto}
 .head{background:#0b2b3c;color:#fff;border-radius:10px 10px 0 0;padding:34px 38px}
 .kicker{font-size:11px;letter-spacing:2.2px;text-transform:uppercase;color:#7fb2cf;font-weight:700}
 h1{margin:12px 0 8px;font-size:30px;line-height:1.2;letter-spacing:-.4px}
-.sub{color:#c3d4de;font-size:14.5px;max-width:62ch;margin:0}
-.body{background:#fff;border-radius:0 0 10px 10px;padding:26px 38px 34px}
+.sub{color:#c3d4de;font-size:14.5px;max-width:64ch;margin:0}
+.body{background:var(--bg);border-radius:0 0 10px 10px;padding:26px 38px 34px}
 .cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-@media(max-width:720px){.cards{grid-template-columns:1fr}}
+@media(max-width:720px){.cards{grid-template-columns:1fr}.body,.head{padding-left:22px;padding-right:22px}}
 a.card{display:block;border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:8px;
   padding:18px 20px;text-decoration:none;color:var(--ink);background:#fff;transition:box-shadow .15s,transform .15s}
 a.card:hover{box-shadow:0 6px 18px rgba(0,0,0,.10);transform:translateY(-1px)}
 a.card .t{font-size:17px;font-weight:700;color:var(--acc)}
 a.card .d{font-size:13px;color:var(--mut);margin-top:6px;line-height:1.5}
 a.card .m{font-size:11.5px;color:var(--mut);margin-top:10px;font-variant-numeric:tabular-nums}
+
+.tom{margin-top:18px;border:1px solid var(--line);border-top:4px solid var(--acc2);border-radius:8px;background:#fff;overflow:hidden}
+.tomhd{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:baseline;justify-content:space-between;
+  padding:18px 20px 12px;border-bottom:1px solid var(--line);background:linear-gradient(0deg,#f7fafb,#fff)}
+.tomhd .t{font-size:17px;font-weight:700;color:var(--acc)}
+.tomhd .t small{display:block;font-size:12px;font-weight:400;color:var(--mut);margin-top:4px;letter-spacing:.2px}
+.tomhd a.open{font-size:12.5px;font-weight:700;color:var(--acc2);text-decoration:none;border:1px solid var(--acc2);
+  border-radius:20px;padding:6px 14px;white-space:nowrap}
+.tomhd a.open:hover{background:var(--acc2);color:#fff}
+.tomstats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-bottom:1px solid var(--line)}
+@media(max-width:720px){.tomstats{grid-template-columns:repeat(2,1fr)}}
+.tomstats div{padding:14px 18px;border-left:1px solid var(--line)}
+.tomstats div:first-child{border-left:0}
+.tomstats b{display:block;font-size:24px;font-weight:800;line-height:1.05;letter-spacing:-.5px}
+.tomstats span{display:block;font-size:11.5px;color:var(--mut);margin-top:3px;line-height:1.35}
+.tomstats .w b{color:var(--warn)}
+.tomstats .r b{color:var(--bad)}
+.tomlinks{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line)}
+@media(max-width:820px){.tomlinks{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:460px){.tomlinks{grid-template-columns:1fr}}
+.tomlinks a{background:#fff;padding:13px 16px;text-decoration:none;color:var(--ink);display:block;transition:background .12s}
+.tomlinks a:hover{background:#f2f7f9}
+.tomlinks a b{display:block;font-size:13px;color:var(--acc2)}
+.tomlinks a span{display:block;font-size:11.5px;color:var(--mut);margin-top:3px;line-height:1.35}
+
 .note{margin:22px 0 0;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--mut);line-height:1.6}
 </style>
 </head>
@@ -33,14 +57,15 @@ a.card .m{font-size:11.5px;color:var(--mut);margin-top:10px;font-variant-numeric
     <div class="kicker">AKIJ Resource Limited · Managing Director's Office</div>
     <h1>Strategic Marketing Manpower Audit</h1>
     <p class="sub">Evidence-based assessment of the marketing workforce: role fit, qualifications, competencies, manpower
-    gaps and individual assessments across 9 sections and 57 employees.</p>
+    gaps, individual assessments and the CBDO Target Operating Model — across 9 sections and 57 employees.</p>
   </div>
+
   <div class="body">
     <div class="cards">
       <a class="card" href="audit.html">
         <div class="t">Audit report</div>
-        <div class="d">19 tabs: executive summary, workforce baseline, section analysis, individual assessment for every
-        employee, gap register, mitigation tracker, 180-day roadmap and the decisions required.</div>
+        <div class="d">20 tabs: executive summary, workforce baseline, section analysis, individual assessment for every
+        employee, capability ranking, TOM, gap register, mitigation tracker, 180-day roadmap and the decisions required.</div>
         <div class="m">57 employees · 23 gaps · 7 decisions</div>
       </a>
       <a class="card" href="dashboard.html">
@@ -50,8 +75,33 @@ a.card .m{font-size:11.5px;color:var(--mut);margin-top:10px;font-variant-numeric
         <div class="m">342 KPIs · 9 sections · 570 assessment cells</div>
       </a>
     </div>
+
+    <div class="tom">
+      <div class="tomhd">
+        <div class="t">Target Operating Model (TOM)
+          <small>CBDO functional TOM · capability census, opportunity and problem register, objective cascade, SOP register</small>
+        </div>
+        <a class="open" href="audit.html#s8">Open the TOM tab →</a>
+      </div>
+
+      <div class="tomstats">
+        <div><b>15</b><span>capabilities rated across 5 domains</span></div>
+        <div class="r"><b>2.2 <small>/ 4.0</small></b><span>average maturity vs required, gap 2.0</span></div>
+        <div><b>8</b><span>workstreams, 39 tracked activities</span></div>
+        <div class="w"><b>17.9×</b><span>person revenue targets over the function target</span></div>
+      </div>
+
+      <div class="tomlinks">
+        <a href="audit.html#tom-capabilities"><b>Capability architecture</b><span>15 capabilities, maturity versus target, BUILD or IMPROVE</span></a>
+        <a href="audit.html#tom-opportunities"><b>Opportunity &amp; problem register</b><span>5 opportunities, 5 problems, and whether the gap is process, people or technology</span></a>
+        <a href="audit.html#tom-cascade"><b>Objective cascade</b><span>activity → output → outcome → impact across all 8 workstreams</span></a>
+        <a href="audit.html#tom-revenue"><b>Revenue target alignment</b><span>why BDT 870.37 crore of person targets sits against a 48.59 crore December target</span></a>
+      </div>
+    </div>
+
     <p class="note">Analysis date 7 December 2026 · dashboard data pulled 7 December 2026, 09:48 · PeopleDesk and ERP
-    extraction 7 December 2026. No KPI in the framework carries a recorded actual, so performance is not assessed
+    extraction 7 December 2026 · TOM source: CBDO functional TOM set (Annex v3, Rollout Plan FY26-27 v3, Glossary),
+    draft for functional vetting. No KPI in the framework carries a recorded actual, so performance is not assessed
     anywhere in this material; formal psychometric, cognitive, 360-degree and emotional-intelligence results are recorded
     as pending rather than fabricated.</p>
   </div>
